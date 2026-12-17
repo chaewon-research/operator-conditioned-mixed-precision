@@ -3,7 +3,7 @@
 **Chaewon Yoon** · University of Wisconsin–Madison  
 **IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027), Algorithms Track · Accepted**
 
-[Paper](Yoon_WACV2027_Operator_Conditioned_Mixed_Precision_Author_Manuscript.pdf) · [Supplement](Yoon_WACV2027_Operator_Conditioned_Mixed_Precision_Supplement.pdf)
+[Paper](Yoon_WACV2027_Operator_Conditioned_Mixed_Precision_Author_Manuscript.pdf) · [Supplement](Yoon_WACV2027_Operator_Conditioned_Mixed_Precision_Supplement.pdf) · [Poster](WACV2027_Poster.pdf) · [Oral Presentation](WACV2027_Oral_Presentation.pdf)
 
 ## Overview
 
